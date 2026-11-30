@@ -23,7 +23,7 @@ Authorization: Bearer <token>
 - Solo se puede activar **una vez por workspace**
 - No se requiere tarjeta de crédito para iniciar
 - 5 días antes del vencimiento recibirás un email de aviso
-- Al vencer, el workspace vuelve automáticamente al plan **Free**
+- Al vencer, el workspace vuelve automáticamente al plan **Gratis**
 
 ### Estado de la prueba
 
@@ -42,7 +42,7 @@ GET /billing/workspace/:workspaceId
 
 | `status` | Descripción |
 |---|---|
-| `none` | Sin suscripción activa (plan Free) |
+| `none` | Sin suscripción activa (plan Gratis) |
 | `trialing` | En período de prueba |
 | `active` | Suscripción paga activa |
 | `canceled` | Cancelada, acceso hasta fin del período |
