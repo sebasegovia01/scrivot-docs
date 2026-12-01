@@ -1,34 +1,27 @@
 ---
 title: Planes
-description: Comparativa de planes Gratis, Pro y Enterprise
+description: Comparativa de los planes Pro y Enterprise
 ---
 
 ## Comparativa de planes
 
-<CardGroup cols={3}>
-  <Card title="Gratis" icon="seedling">
-    **$0/mes**
+Toda cuenta nueva parte con **1 mes de Pro gratis, sin tarjeta**. Después, para seguir usando Scrivot hay que contratar Pro. Más detalles en [Prueba gratuita](/billing/trial).
+
+<CardGroup cols={2}>
+  <Card title="Pro" icon="bolt">
+    **$29.990/mes + IVA**
 
     - 1 chatbot
-    - 30 conversaciones/mes
-    - 15 intenciones (RAG)
-    - Apariencia del widget
-    - Sistema de valoraciones
-    - Dashboard básico
-    - Tickets de soporte
-  </Card>
-
-  <Card title="Pro" icon="bolt">
-    **Desde $X/mes**
-
-    - Todo lo del plan Gratis, más:
     - Conversaciones ilimitadas
     - Intenciones ilimitadas
+    - WhatsApp, Instagram y widget web
     - Monitoreo en tiempo real
     - Modo humano (handoff)
-    - Widget completo (comportamiento avanzado)
+    - Widget completo (apariencia y comportamiento avanzado)
+    - Sistema de valoraciones
     - Hasta 3 miembros del equipo
     - Analytics avanzados
+    - Tickets de soporte
   </Card>
 
   <Card title="Enterprise" icon="building">
@@ -46,33 +39,20 @@ description: Comparativa de planes Gratis, Pro y Enterprise
 
 ---
 
-## Límite de conversaciones (plan Gratis)
+## Al terminar la prueba
 
-El plan Gratis tiene un límite de **30 conversaciones por mes calendario** (contadas en zona horaria America/Santiago).
+Si al terminar el mes de prueba no contratas Pro, la cuenta queda **pausada** hasta que lo contrates:
 
-- El límite se reinicia el **1 de cada mes**
-- Las conversaciones activas no se cortan al alcanzar el límite
-- Al alcanzar el límite, **no se permiten nuevas conversaciones** hasta el próximo mes o hasta actualizar el plan
+- El widget **no se muestra** en tu sitio
+- WhatsApp e Instagram **no responden**
+- El panel muestra la pantalla para contratar Pro
 
-Para verificar el uso actual:
-
-```http
-GET /billing/workspace/:workspaceId/usage
-```
-
-```json
-{
-  "allowed": false,
-  "used": 30,
-  "limit": 30,
-  "plan": "free"
-}
-```
+No se borra nada: tu chatbot, tus intenciones, tus productos y tus conversaciones siguen ahí. Al contratar, todo sigue como lo dejaste.
 
 ---
 
-## Cambiar de plan
+## Contratar Pro
 
-Para actualizar al plan Pro, ve a **Workspace → Billing → Suscribirse** y selecciona el intervalo de facturación (mensual o anual).
+Para contratar el plan Pro, ve a **Workspace → Billing → Suscribirse** y selecciona el intervalo de facturación (mensual o anual).
 
 El pago se procesa a través de **MercadoPago**.

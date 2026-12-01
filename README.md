@@ -27,7 +27,7 @@ quickstart.mdx        Puesta en marcha
 planes.mdx            Planes (resumen; el detalle vive en billing/)
 widget/               Instalación en el sitio, apariencia, dominios
 chatbot/              Intenciones, RAG, idiomas
-billing/              Planes, prueba gratuita, límites
+billing/              Planes, prueba gratuita, uso y cuenta pausada
 logo/                 SVG claro y oscuro
 mint.json             Navegación, colores, enlaces
 ```

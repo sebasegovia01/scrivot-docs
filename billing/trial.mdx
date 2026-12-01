@@ -1,17 +1,19 @@
 ---
 title: Prueba gratuita
-description: 30 días de Pro sin costo
+description: 1 mes de Pro sin costo y sin tarjeta
 ---
 
-## Prueba de 30 días
+## Prueba de 1 mes
 
-Cada espacio de trabajo puede activar **una prueba gratuita de 30 días** del plan Pro. Durante el período de prueba tienes acceso a todas las funcionalidades Pro sin límite de conversaciones.
+Toda cuenta nueva parte con **un mes de Pro gratis**, sin tarjeta de crédito. Durante la prueba tienes acceso a todas las funcionalidades Pro, sin límite de conversaciones.
 
-### Activar la prueba
+Scrivot no tiene un plan sin pago: al terminar la prueba, para seguir usando Scrivot hay que contratar Pro.
 
-Desde el panel, ve a **Espacio de trabajo → Facturación → Iniciar prueba gratuita**.
+### Cómo empieza
 
-O via API:
+La prueba se activa sola al crear tu espacio de trabajo. No tienes que hacer nada.
+
+También existe el endpoint para activarla, por ejemplo si el espacio de trabajo se creó sin ella:
 
 ```http
 POST /billing/workspace/:workspaceId/start-trial
@@ -22,8 +24,20 @@ Authorization: Bearer <token>
 
 - Solo se puede activar **una vez por workspace**
 - No se requiere tarjeta de crédito para iniciar
-- 5 días antes del vencimiento recibirás un email de aviso
-- Al vencer, el workspace vuelve automáticamente al plan **Gratis**
+- Antes del vencimiento recibirás recordatorios por email: cuando quede una semana, cuando queden 3 días y el último día
+- Para seguir usando Scrivot, contrata Pro desde **Workspace → Billing → Suscribirse**
+
+### Si no contratas Pro
+
+Al terminar el mes sin contratar, la cuenta queda **pausada** hasta que contrates Pro:
+
+- El widget **no se muestra** en tu sitio
+- WhatsApp e Instagram **no responden**
+- El panel muestra la pantalla para contratar Pro
+
+<Info>
+  No se borra nada. Al contratar Pro, tu chatbot, tus intenciones, tus productos y tus conversaciones siguen como los dejaste.
+</Info>
 
 ### Estado de la prueba
 
@@ -42,7 +56,7 @@ GET /billing/workspace/:workspaceId
 
 | `status` | Descripción |
 |---|---|
-| `none` | Sin suscripción activa (plan Gratis) |
+| `none` | Sin suscripción activa: la prueba terminó sin contratar Pro y la cuenta está pausada |
 | `trialing` | En período de prueba |
 | `active` | Suscripción paga activa |
 | `canceled` | Cancelada, acceso hasta fin del período |
