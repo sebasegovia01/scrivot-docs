@@ -11,7 +11,7 @@ Cada vez que un usuario inicia una **nueva sesión de chat** con tu widget, se c
 - Si el usuario recarga la página pero tiene la misma sesión en localStorage, **no se crea un nuevo thread**
 - El contador resetea el **1 de cada mes** (zona horaria America/Santiago)
 
-En los planes **Pro** y **Enterprise** (y durante el mes de prueba) las conversaciones son **ilimitadas**: el contador sirve para ver el uso, no para cortar el servicio.
+En los planes **Pro** y **Enterprise** (y durante la prueba gratis) las conversaciones son **ilimitadas**: el contador sirve para ver el uso, no para cortar el servicio.
 
 ---
 
@@ -41,7 +41,7 @@ GET /billing/workspace/:workspaceId/usage
 
 ## Cuenta pausada
 
-Si el mes de prueba termina sin contratar Pro, la cuenta queda **pausada** y `allowed` pasa a `false`:
+Si la prueba gratis termina sin contratar Pro, la cuenta queda **pausada** y `allowed` pasa a `false`:
 
 1. El widget **no se muestra** en tu sitio
 2. WhatsApp e Instagram **no responden**
